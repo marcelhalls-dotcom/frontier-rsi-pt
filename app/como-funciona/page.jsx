@@ -4,6 +4,8 @@ export const metadata = {
   title: "Como funciona o FrontierRSI",
   description:
     "Explicação própria, em português, do autoaprimoramento recursivo, dos níveis L1, L2 e L3, das categorias de tarefas e da pontuação do FrontierRSI.",
+  alternates: { canonical: "/como-funciona/" },
+  openGraph: { url: "https://rsi.gerenciamento.ai/como-funciona/" },
 };
 
 export default function HowItWorksPage() {

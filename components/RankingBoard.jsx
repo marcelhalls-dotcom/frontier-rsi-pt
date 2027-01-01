@@ -42,7 +42,7 @@ export default function RankingBoard({ initial }) {
 
   useEffect(() => {
     let cancelled = false;
-    fetch("/api/ranking")
+    fetch("/data/ranking.json")
       .then((res) => (res.ok ? res.json() : null))
       .then((json) => {
         if (!cancelled && json?.ranking?.length) setData(json);

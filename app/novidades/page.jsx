@@ -1,12 +1,12 @@
 import { Footer, Header, SourceNotice } from "../../components/SiteChrome.jsx";
 import { getRankingForPage } from "../../lib/page.mjs";
 
-export const dynamic = "force-dynamic";
-
 export const metadata = {
   title: "Novidades do ranking FrontierRSI",
   description:
     "Atualizações do ranking FrontierRSI recontadas em português, com datas públicas e atribuição à Abundant AI.",
+  alternates: { canonical: "/novidades/" },
+  openGraph: { url: "https://rsi.gerenciamento.ai/novidades/" },
 };
 
 function formatDate(iso) {

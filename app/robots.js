@@ -1,9 +1,11 @@
+export const dynamic = "force-static";
+
 export default function robots() {
   return {
     rules: {
       userAgent: "*",
       allow: "/",
     },
-    sitemap: "/sitemap.xml",
+    sitemap: "https://rsi.gerenciamento.ai/sitemap.xml",
   };
 }

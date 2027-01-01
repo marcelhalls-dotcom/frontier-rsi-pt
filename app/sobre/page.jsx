@@ -4,6 +4,8 @@ export const metadata = {
   title: "Sobre este site",
   description:
     "Quem mantém a leitura em português do FrontierRSI: Gerenciamento Cloud, site independente, contato e aviso de não afiliação.",
+  alternates: { canonical: "/sobre/" },
+  openGraph: { url: "https://rsi.gerenciamento.ai/sobre/" },
 };
 
 export default function AboutPage() {

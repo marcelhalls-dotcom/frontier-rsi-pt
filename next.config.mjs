@@ -1,8 +1,10 @@
 /** @type {import("next").NextConfig} */
 const nextConfig = {
+  output: "export",
+  trailingSlash: true,
   reactStrictMode: true,
   poweredByHeader: false,
-  serverExternalPackages: ["@electric-sql/pglite", "pg"],
+  images: { unoptimized: true },
 };
 
 export default nextConfig;

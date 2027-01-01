@@ -2,12 +2,12 @@ import { Footer, Header, SourceNotice } from "../components/SiteChrome.jsx";
 import RankingBoard from "../components/RankingBoard.jsx";
 import { getRankingForPage } from "../lib/page.mjs";
 
-export const dynamic = "force-dynamic";
-
 export const metadata = {
   title: "Ranking FrontierRSI em português",
   description:
     "Tabela e gráfico do ranking FrontierRSI em português do Brasil, com filtro por categoria, fonte e data da última coleta.",
+  alternates: { canonical: "/" },
+  openGraph: { url: "https://rsi.gerenciamento.ai/" },
 };
 
 export default async function HomePage() {

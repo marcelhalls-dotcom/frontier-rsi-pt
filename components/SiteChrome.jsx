@@ -33,7 +33,14 @@ export function Header({ current }) {
           <ul>
             {items.map(([href, label]) => (
               <li key={href}>
-                <Link href={href} aria-current={current === href ? "page" : undefined}>
+                <Link
+                  href={href}
+                  aria-current={
+                    current === href || current === `${href}/` || `${current}/` === href
+                      ? "page"
+                      : undefined
+                  }
+                >
                   {label}
                 </Link>
               </li>
