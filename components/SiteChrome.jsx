@@ -65,7 +65,7 @@ export function Footer() {
         </p>
         <p>
           Mantido por{" "}
-          <a href="https://www.gerenciamento.com.br" rel="noopener noreferrer">
+          <a href="https://gerenciamento.ai" rel="noopener noreferrer">
             Gerenciamento Cloud
           </a>
           . Sem cadastro, sem anúncios e sem rastreadores de terceiros.
