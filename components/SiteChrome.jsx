@@ -70,6 +70,19 @@ export function Footer() {
           </a>
           . Sem cadastro, sem anúncios e sem rastreadores de terceiros.
         </p>
+        <p className="footer-cta">
+          Quer levar IA agêntica para a sua empresa?{" "}
+          <a href="https://gerenciamento.ai/treinamento/" rel="noopener noreferrer">
+            Conheça a Formação DNA Agêntico
+          </a>
+          .
+        </p>
+        <p className="footer-social">
+          Instagram:{" "}
+          <a href="https://www.instagram.com/gerenciamentocloud/" rel="noopener noreferrer">
+            @gerenciamentocloud
+          </a>
+        </p>
       </div>
     </footer>
   );
