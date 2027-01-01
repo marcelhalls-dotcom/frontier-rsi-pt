@@ -1,13 +1,25 @@
 import { Footer, Header, SourceNotice } from "../components/SiteChrome.jsx";
+import Glossary from "../components/Glossary.jsx";
 import RankingBoard from "../components/RankingBoard.jsx";
 import { getRankingForPage } from "../lib/page.mjs";
 
+const HOME_TITLE = "Qual IA melhora a própria IA? Ranking FrontierRSI em português";
+const HOME_DESCRIPTION =
+  "Qual IA já consegue melhorar a própria IA? Ranking FrontierRSI em português, com treino, ajuste, inferência e kernels de GPU, fonte e data da última coleta.";
+
 export const metadata = {
-  title: "Ranking FrontierRSI em português",
-  description:
-    "Tabela e gráfico do ranking FrontierRSI em português do Brasil, com filtro por categoria, fonte e data da última coleta.",
+  title: { absolute: HOME_TITLE },
+  description: HOME_DESCRIPTION,
   alternates: { canonical: "/" },
-  openGraph: { url: "https://rsi.gerenciamento.ai/" },
+  openGraph: {
+    url: "https://rsi.gerenciamento.ai/",
+    title: HOME_TITLE,
+    description: HOME_DESCRIPTION,
+  },
+  twitter: {
+    title: HOME_TITLE,
+    description: HOME_DESCRIPTION,
+  },
 };
 
 export default async function HomePage() {
@@ -18,7 +30,8 @@ export default async function HomePage() {
       <Header current="/" />
       <main id="conteudo" className="wrap">
         <RankingBoard initial={ranking} />
-        <section className="grid-3">
+        <Glossary />
+        <section className="grid-2">
           <article className="card">
             <h2>O que este site faz</h2>
             <p>
@@ -27,17 +40,11 @@ export default async function HomePage() {
             </p>
           </article>
           <article className="card">
-            <h2>O que ele não faz</h2>
-            <p>
-              Não reproduz o site original, não traduz os textos deles e não se
-              apresenta como canal oficial da Abundant AI.
-            </p>
-          </article>
-          <article className="card">
             <h2>Como ler a nota</h2>
             <p>
-              A escala vai de 0 a 150. Cem pontos equivalem ao nível de referência
-              congelado. O detalhe do cálculo está em Como funciona.
+              A escala vai de 0 a 150. Em cada tarefa, 100 pontos significam
+              igualar uma das melhores soluções válidas já demonstradas, a
+              referência congelada. O detalhe do cálculo está em Como funciona.
             </p>
           </article>
         </section>

@@ -6,7 +6,12 @@ export const metadata = {
   description:
     "Atualizações do ranking FrontierRSI recontadas em português, com datas públicas e atribuição à Abundant AI.",
   alternates: { canonical: "/novidades/" },
-  openGraph: { url: "https://rsi.gerenciamento.ai/novidades/" },
+  openGraph: {
+    url: "https://rsi.gerenciamento.ai/novidades/",
+    title: "Novidades do ranking FrontierRSI | FrontierRSI em português",
+    description:
+      "Atualizações do ranking FrontierRSI recontadas em português, com datas públicas e atribuição à Abundant AI.",
+  },
 };
 
 function formatDate(iso) {

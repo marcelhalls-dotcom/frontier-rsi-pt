@@ -1,6 +1,8 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
+import TermHint from "./TermHint.jsx";
+import { GLOSSARY } from "../lib/glossary.mjs";
 
 const CATEGORIES = [
   ["geral", "Todas as tarefas"],
@@ -39,6 +41,7 @@ function scoreFor(row, category) {
 export default function RankingBoard({ initial }) {
   const [data, setData] = useState(initial);
   const [category, setCategory] = useState("geral");
+  const [openTerm, setOpenTerm] = useState(null);
 
   useEffect(() => {
     let cancelled = false;
@@ -61,6 +64,13 @@ export default function RankingBoard({ initial }) {
 
   const maxScale = data?.escalaMaxima ?? 150;
   const leader = rows[0];
+  const overallLeader = useMemo(() => {
+    const list = [...(data?.ranking ?? [])];
+    list.sort((a, b) => b.nota - a.nota || a.modelo.localeCompare(b.modelo, "pt-BR"));
+    return list[0] ?? null;
+  }, [data]);
+  const anyReachesHundred = (data?.ranking ?? []).some((row) => Number(row.nota) >= 100);
+  const taskCount = data?.tarefas;
 
   return (
     <>
@@ -81,7 +91,31 @@ export default function RankingBoard({ initial }) {
             {leader ? `${formatScore(leader.notaVista)} de ${maxScale}` : "sem dados"}
             {data?.versao ? ` · ${data.versao}` : ""}
           </p>
+          {overallLeader ? (
+            <p className="score-note">
+              Na média
+              {taskCount ? ` das ${taskCount} tarefas` : " geral"}, {overallLeader.modelo}{" "}
+              marca {formatScore(overallLeader.nota)}. Em cada tarefa, 100 pontos
+              significam igualar uma das melhores soluções válidas já demonstradas, a
+              referência congelada.{" "}
+              {anyReachesHundred
+                ? "Há modelo que chega a 100 nessa média."
+                : "Nenhum modelo chega a 100 nessa média."}
+            </p>
+          ) : null}
         </aside>
+      </section>
+
+      <section className="panel why" aria-labelledby="porque-title">
+        <h2 id="porque-title">Por que este ranking importa</h2>
+        <p>
+          Este ranking mede se a IA já consegue fazer a pesquisa e a engenharia
+          para melhorar a própria IA: treino, ajuste, inferência e os kernels de
+          GPU que rodam os modelos.
+        </p>
+        <p>
+          Um exemplo simples: um modelo que deixa mais rápido o próprio treino.
+        </p>
       </section>
 
       <section className="panel" aria-labelledby="ranking-title">
@@ -93,7 +127,9 @@ export default function RankingBoard({ initial }) {
               <a href="https://frontier-rsi.org" rel="noopener noreferrer">
                 FrontierRSI, por Abundant AI (frontier-rsi.org)
               </a>
-              . Última coleta: {formatDate(data?.coletadoEm)} (horário de Brasília).
+            </p>
+            <p className="meta">
+              Última coleta: {formatDate(data?.coletadoEm)} (horário de Brasília).
               {data?.ultimaColetaOk === false
                 ? " A tentativa mais recente falhou; a tabela mantém os últimos números bons."
                 : ""}
@@ -113,14 +149,36 @@ export default function RankingBoard({ initial }) {
           </div>
         </div>
 
+        {openTerm ? (
+          <p id="termo-aberto" className="term-live" role="status">
+            <strong>{openTerm}:</strong> {GLOSSARY[openTerm]}
+          </p>
+        ) : (
+          <p id="termo-aberto" className="sr-only">
+            Toque em harness ou esforço para ver o significado.
+          </p>
+        )}
+
         <div className="table-wrap">
           <table>
             <thead>
               <tr>
                 <th>Posição</th>
                 <th>Modelo</th>
-                <th>Harness</th>
-                <th>Esforço</th>
+                <th>
+                  <TermHint
+                    term="harness"
+                    open={openTerm === "harness"}
+                    onToggle={(term) => setOpenTerm((current) => (current === term ? null : term))}
+                  />
+                </th>
+                <th>
+                  <TermHint
+                    term="esforço"
+                    open={openTerm === "esforço"}
+                    onToggle={(term) => setOpenTerm((current) => (current === term ? null : term))}
+                  />
+                </th>
                 <th className="num">Nota (0 a {maxScale})</th>
               </tr>
             </thead>

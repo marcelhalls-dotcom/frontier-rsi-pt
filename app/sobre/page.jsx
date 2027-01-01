@@ -5,7 +5,12 @@ export const metadata = {
   description:
     "Quem mantém a leitura em português do FrontierRSI: Gerenciamento Cloud, site independente, contato e aviso de não afiliação.",
   alternates: { canonical: "/sobre/" },
-  openGraph: { url: "https://rsi.gerenciamento.ai/sobre/" },
+  openGraph: {
+    url: "https://rsi.gerenciamento.ai/sobre/",
+    title: "Sobre este site | FrontierRSI em português",
+    description:
+      "Quem mantém a leitura em português do FrontierRSI: Gerenciamento Cloud, site independente, contato e aviso de não afiliação.",
+  },
 };
 
 export default function AboutPage() {
@@ -20,8 +25,8 @@ export default function AboutPage() {
           <p>
             Este site é mantido pela Gerenciamento Cloud, prestadora de
             infraestrutura de TI e IA no Brasil. O site institucional é{" "}
-            <a href="https://www.gerenciamento.com.br" rel="noopener noreferrer">
-              www.gerenciamento.com.br
+            <a href="https://gerenciamento.ai" rel="noopener noreferrer">
+              gerenciamento.ai
             </a>
             .
           </p>
@@ -65,8 +70,10 @@ export default function AboutPage() {
             E-mail:{" "}
             <a href="mailto:contato@gerenciamento.com.br">contato@gerenciamento.com.br</a>
             <br />
-            Telefone:{" "}
-            <a href="tel:+5579999232505">(79) 99923-2505</a>
+            Direct do Instagram:{" "}
+            <a href="https://ig.me/m/gerenciamentocloud" rel="noopener noreferrer">
+              @gerenciamentocloud
+            </a>
             <br />
             Endereço: Rua Ananias Azevedo, 184, Sala 62, Treze de Julho,
             Aracaju/SE, CEP 49020-535.

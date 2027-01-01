@@ -5,7 +5,7 @@ const site = "https://rsi.gerenciamento.ai";
 export const metadata = {
   metadataBase: new URL(site),
   title: {
-    default: "FrontierRSI em português | Ranking comentado",
+    default: "Qual IA melhora a própria IA? Ranking FrontierRSI em português",
     template: "%s | FrontierRSI em português",
   },
   description:
@@ -16,9 +16,9 @@ export const metadata = {
     type: "website",
     url: `${site}/`,
     siteName: "FrontierRSI em português",
-    title: "FrontierRSI em português | Ranking comentado",
+    title: "Qual IA melhora a própria IA? Ranking FrontierRSI em português",
     description:
-      "Site independente da Gerenciamento Cloud sobre o benchmark FrontierRSI, com ranking público atribuído à Abundant AI.",
+      "Qual IA já consegue melhorar a própria IA? Ranking FrontierRSI em português, com treino, ajuste, inferência e kernels de GPU, fonte e data da última coleta.",
     images: [{ url: `${site}/og.jpg`, width: 1200, height: 630, type: "image/jpeg" }],
   },
   robots: { index: true, follow: true },
@@ -29,7 +29,6 @@ export default function RootLayout({ children }) {
   return (
     <html lang="pt-BR">
       <head>
-        <meta property="og:title" content="FrontierRSI em português" />
         <meta property="og:image" content={`${site}/og.jpg`} />
         <meta property="og:image:type" content="image/jpeg" />
         <meta property="og:image:width" content="1200" />

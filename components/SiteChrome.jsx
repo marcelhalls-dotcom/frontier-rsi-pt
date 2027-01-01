@@ -65,10 +65,23 @@ export function Footer() {
         </p>
         <p>
           Mantido por{" "}
-          <a href="https://www.gerenciamento.com.br" rel="noopener noreferrer">
+          <a href="https://gerenciamento.ai" rel="noopener noreferrer">
             Gerenciamento Cloud
           </a>
           . Sem cadastro, sem anúncios e sem rastreadores de terceiros.
+        </p>
+        <p className="footer-cta">
+          Quer levar IA agêntica para a sua empresa?{" "}
+          <a href="https://gerenciamento.ai/treinamento/" rel="noopener noreferrer">
+            Conheça a Formação DNA Agêntico
+          </a>
+          .
+        </p>
+        <p className="footer-social">
+          Instagram:{" "}
+          <a href="https://www.instagram.com/gerenciamentocloud/" rel="noopener noreferrer">
+            @gerenciamentocloud
+          </a>
         </p>
       </div>
     </footer>

@@ -137,6 +137,70 @@ main { padding: 18px 0 48px; }
   font-family: Georgia, "Times New Roman", serif;
   font-size: 1.8rem;
 }
+.stat-card .score-note {
+  margin: 12px 0 0;
+  color: var(--ink);
+  font-size: 0.92rem;
+  line-height: 1.45;
+}
+
+.why p { margin: 0 0 10px; }
+.why p:last-child { margin-bottom: 0; }
+
+.glossary dl {
+  display: grid;
+  gap: 12px;
+  margin: 0;
+}
+.glossary dt {
+  font-weight: 700;
+  text-transform: lowercase;
+}
+.glossary dd { margin: 2px 0 0; color: #2c2822; }
+
+.term-btn {
+  position: relative;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-weight: 600;
+  padding: 0;
+  cursor: pointer;
+  text-decoration: underline;
+  text-decoration-style: dotted;
+  text-underline-offset: 3px;
+}
+.term-mark {
+  display: inline-block;
+  margin-left: 4px;
+  width: 1.1em;
+  height: 1.1em;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  font-size: 0.75em;
+  line-height: 1.1em;
+  text-align: center;
+  text-decoration: none;
+}
+.term-live {
+  margin: 0 0 12px;
+  padding: 10px 12px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
 
 .panel { padding: 22px; margin: 18px 0; }
 .panel h2, .card h2, .card h3 {
@@ -177,7 +241,7 @@ main { padding: 18px 0 48px; }
   font-size: 0.92rem;
 }
 
-.table-wrap { overflow-x: auto; }
+.table-wrap { overflow-x: auto; position: relative; }
 table {
   width: 100%;
   border-collapse: collapse;
@@ -190,6 +254,7 @@ th, td {
   white-space: nowrap;
 }
 th { color: var(--muted); font-weight: 600; font-size: 0.86rem; }
+th .term-btn { color: var(--muted); }
 td.num, th.num { text-align: right; }
 .rank-1 td { font-weight: 700; }
 
@@ -256,6 +321,8 @@ td.num, th.num { text-align: right; }
   text-align: left;
   margin-bottom: 10px;
 }
+.footer-cta, .footer-social { margin: 8px 0 0; }
+.footer-cta a, .footer-social a { color: var(--navy); }
 
 @media (max-width: 860px) {
   .hero, .grid-2, .grid-3, .timeline li, .bar-row {

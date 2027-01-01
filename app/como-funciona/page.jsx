@@ -5,7 +5,12 @@ export const metadata = {
   description:
     "Explicação própria, em português, do autoaprimoramento recursivo, dos níveis L1, L2 e L3, das categorias de tarefas e da pontuação do FrontierRSI.",
   alternates: { canonical: "/como-funciona/" },
-  openGraph: { url: "https://rsi.gerenciamento.ai/como-funciona/" },
+  openGraph: {
+    url: "https://rsi.gerenciamento.ai/como-funciona/",
+    title: "Como funciona o FrontierRSI | FrontierRSI em português",
+    description:
+      "Explicação própria, em português, do autoaprimoramento recursivo, dos níveis L1, L2 e L3, das categorias de tarefas e da pontuação do FrontierRSI.",
+  },
 };
 
 export default function HowItWorksPage() {
@@ -128,10 +133,12 @@ export default function HowItWorksPage() {
           <h2>Como a nota é montada</h2>
           <p>
             Cada tarefa produz uma medida bruta: perda, tempo, vazão ou taxa de
-            acerto. Essa medida vira uma nota comparável. A solução de
-            referência, escolhida entre entregas válidas e depois congelada, vale
-            100. Empatar com ela rende 100; ficar abaixo rende menos; superar
-            rende mais, até o teto de 150 adotado na versão 1.2.
+            acerto. Essa medida vira uma nota comparável. Em cada tarefa, a
+            referência é uma das melhores soluções válidas já demonstradas, e
+            essa referência fica congelada. Igualar a referência vale 100.
+            Ficar abaixo rende menos; superar rende mais, até o teto de 150
+            adotado na versão 1.2. Uma média de 100 no conjunto das tarefas
+            corresponde a esse nível de referência.
           </p>
           <p>
             Há um piso. Na regra atual, a tentativa precisa passar de 70% do
