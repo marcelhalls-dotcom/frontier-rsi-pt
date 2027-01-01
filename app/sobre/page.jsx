@@ -74,9 +74,6 @@ export default function AboutPage() {
             <a href="https://ig.me/m/gerenciamentocloud" rel="noopener noreferrer">
               @gerenciamentocloud
             </a>
-            <br />
-            Endereço: Rua Ananias Azevedo, 184, Sala 62, Treze de Julho,
-            Aracaju/SE, CEP 49020-535.
           </p>
         </section>
       </main>
