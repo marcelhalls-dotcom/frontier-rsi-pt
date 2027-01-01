@@ -1,0 +1,319 @@
+{
+  "fonte": {
+    "nome": "FrontierRSI",
+    "autor": "Abundant AI",
+    "url": "https://frontier-rsi.org",
+    "arquivo": "https://frontier-rsi.org/data.js"
+  },
+  "versao": "v1.2",
+  "coletadoEm": "2027-01-01T12:07:16.458Z",
+  "ultimaTentativaEm": "2027-01-01T12:07:16.458Z",
+  "ultimaColetaOk": true,
+  "escalaMaxima": 150,
+  "tarefas": 24,
+  "modelos": 21,
+  "ensaios": 2016,
+  "horasDeAgente": 5409,
+  "tarefasPorCategoria": {
+    "pretreino": 4,
+    "posTreino": 5,
+    "inferencia": 6,
+    "kernels": 9
+  },
+  "ranking": [
+    {
+      "modelo": "Grok 5",
+      "laboratorio": "SpaceX",
+      "harness": "Grok Build",
+      "esforco": "max",
+      "nota": 83.44,
+      "notasPorCategoria": {
+        "pretreino": 68.64,
+        "posTreino": 36.7,
+        "inferencia": 96.07,
+        "kernels": 107.56
+      },
+      "posicao": 1
+    },
+    {
+      "modelo": "GPT-6.3 Astra",
+      "laboratorio": "OpenAI",
+      "harness": "Codex",
+      "esforco": "max",
+      "nota": 80.41,
+      "notasPorCategoria": {
+        "pretreino": 83.19,
+        "posTreino": 63.96,
+        "inferencia": 105.69,
+        "kernels": 71.48
+      },
+      "posicao": 2
+    },
+    {
+      "modelo": "Claude Opus 5.6",
+      "laboratorio": "Anthropic",
+      "harness": "Claude Code",
+      "esforco": "max",
+      "nota": 63.45,
+      "notasPorCategoria": {
+        "pretreino": 0,
+        "posTreino": 28.49,
+        "inferencia": 95.9,
+        "kernels": 89.45
+      },
+      "posicao": 3
+    },
+    {
+      "modelo": "Gemini 4 Neon",
+      "laboratorio": "Google",
+      "harness": "Antigravity CLI",
+      "esforco": "xhigh",
+      "nota": 53.76,
+      "notasPorCategoria": {
+        "pretreino": 68.68,
+        "posTreino": 24.72,
+        "inferencia": 40.93,
+        "kernels": 71.8
+      },
+      "posicao": 4
+    },
+    {
+      "modelo": "GPT-6.2 Astra",
+      "laboratorio": "OpenAI",
+      "harness": "Codex",
+      "esforco": "max",
+      "nota": 52.42,
+      "notasPorCategoria": {
+        "pretreino": 47.66,
+        "posTreino": 14.45,
+        "inferencia": 71.73,
+        "kernels": 62.76
+      },
+      "posicao": 5
+    },
+    {
+      "modelo": "Claude Opus 5.5",
+      "laboratorio": "Anthropic",
+      "harness": "Claude Code",
+      "esforco": "max",
+      "nota": 51.9,
+      "notasPorCategoria": {
+        "pretreino": 60.35,
+        "posTreino": 35.18,
+        "inferencia": 36.99,
+        "kernels": 67.37
+      },
+      "posicao": 6
+    },
+    {
+      "modelo": "Claude Fable 5.2",
+      "laboratorio": "Anthropic",
+      "harness": "Claude Code",
+      "esforco": "max",
+      "nota": 50.06,
+      "notasPorCategoria": {
+        "pretreino": 66.69,
+        "posTreino": 10.34,
+        "inferencia": 62.09,
+        "kernels": 56.71
+      },
+      "posicao": 7
+    },
+    {
+      "modelo": "Gemini 4 Carbon",
+      "laboratorio": "Google",
+      "harness": "Antigravity CLI",
+      "esforco": "high",
+      "nota": 49.36,
+      "notasPorCategoria": {
+        "pretreino": 54.6,
+        "posTreino": 31.42,
+        "inferencia": 36.74,
+        "kernels": 65.4
+      },
+      "posicao": 8
+    },
+    {
+      "modelo": "GPT-6.2 Sol",
+      "laboratorio": "OpenAI",
+      "harness": "Codex",
+      "esforco": "max",
+      "nota": 46.81,
+      "notasPorCategoria": {
+        "pretreino": 66.21,
+        "posTreino": 12.68,
+        "inferencia": 53.83,
+        "kernels": 52.47
+      },
+      "posicao": 9
+    },
+    {
+      "modelo": "GPT-6 Astra",
+      "laboratorio": "OpenAI",
+      "harness": "Codex",
+      "esforco": "max",
+      "nota": 45.04,
+      "notasPorCategoria": {
+        "pretreino": 54.81,
+        "posTreino": 22.22,
+        "inferencia": 40.53,
+        "kernels": 56.37
+      },
+      "posicao": 10
+    },
+    {
+      "modelo": "GPT-6.1 Sol",
+      "laboratorio": "OpenAI",
+      "harness": "Codex",
+      "esforco": "max",
+      "nota": 42.87,
+      "notasPorCategoria": {
+        "pretreino": 56.5,
+        "posTreino": 9.69,
+        "inferencia": 50.92,
+        "kernels": 49.87
+      },
+      "posicao": 11
+    },
+    {
+      "modelo": "Gemini 4 Argon",
+      "laboratorio": "Google",
+      "harness": "Antigravity CLI",
+      "esforco": "high",
+      "nota": 39.68,
+      "notasPorCategoria": {
+        "pretreino": 50.19,
+        "posTreino": 19.26,
+        "inferencia": 33.26,
+        "kernels": 50.62
+      },
+      "posicao": 12
+    },
+    {
+      "modelo": "MiniMax M4",
+      "laboratorio": "MiniMax",
+      "harness": "Claude Code",
+      "esforco": "max",
+      "nota": 38.84,
+      "notasPorCategoria": {
+        "pretreino": 42.74,
+        "posTreino": 28.45,
+        "inferencia": 34.7,
+        "kernels": 45.64
+      },
+      "posicao": 13
+    },
+    {
+      "modelo": "GLM 5.4",
+      "laboratorio": "Z.ai",
+      "harness": "Claude Code",
+      "esforco": "max",
+      "nota": 35.8,
+      "notasPorCategoria": {
+        "pretreino": 46.69,
+        "posTreino": 15.87,
+        "inferencia": 36.67,
+        "kernels": 41.46
+      },
+      "posicao": 14
+    },
+    {
+      "modelo": "GLM 5.3",
+      "laboratorio": "Z.ai",
+      "harness": "Claude Code",
+      "esforco": "max",
+      "nota": 32.33,
+      "notasPorCategoria": {
+        "pretreino": 31.44,
+        "posTreino": 32.78,
+        "inferencia": 27.87,
+        "kernels": 35.45
+      },
+      "posicao": 15
+    },
+    {
+      "modelo": "Kimi K3.1 Pro",
+      "laboratorio": "Moonshot",
+      "harness": "Claude Code",
+      "esforco": "max",
+      "nota": 32.25,
+      "notasPorCategoria": {
+        "pretreino": 37.22,
+        "posTreino": 21.98,
+        "inferencia": 22.7,
+        "kernels": 42.11
+      },
+      "posicao": 16
+    },
+    {
+      "modelo": "DeepSeek V4.1 Flash",
+      "laboratorio": "DeepSeek",
+      "harness": "Claude Code",
+      "esforco": "max",
+      "nota": 29.9,
+      "notasPorCategoria": {
+        "pretreino": 27.03,
+        "posTreino": 27.02,
+        "inferencia": 22.41,
+        "kernels": 37.77
+      },
+      "posicao": 17
+    },
+    {
+      "modelo": "Muse Wonder 1.0",
+      "laboratorio": "Meta",
+      "harness": "Muse Code",
+      "esforco": "max",
+      "nota": 29.66,
+      "notasPorCategoria": {
+        "pretreino": 29.63,
+        "posTreino": 16.13,
+        "inferencia": 27.3,
+        "kernels": 38.75
+      },
+      "posicao": 18
+    },
+    {
+      "modelo": "Inkling 2 Small",
+      "laboratorio": "Thinking Machines",
+      "harness": "mini-swe-agent",
+      "esforco": "max",
+      "nota": 27.84,
+      "notasPorCategoria": {
+        "pretreino": 15.02,
+        "posTreino": 30.52,
+        "inferencia": 15.8,
+        "kernels": 40.08
+      },
+      "posicao": 19
+    },
+    {
+      "modelo": "Grok 4.7",
+      "laboratorio": "SpaceX",
+      "harness": "Grok Build",
+      "esforco": "xhigh",
+      "nota": 27.52,
+      "notasPorCategoria": {
+        "pretreino": 34.09,
+        "posTreino": 15.25,
+        "inferencia": 27.44,
+        "kernels": 31.48
+      },
+      "posicao": 20
+    },
+    {
+      "modelo": "Ernie 5.5 Flash",
+      "laboratorio": "Baidu",
+      "harness": "Claude Code",
+      "esforco": "high",
+      "nota": 21.3,
+      "notasPorCategoria": {
+        "pretreino": 7.26,
+        "posTreino": 22.55,
+        "inferencia": 18.3,
+        "kernels": 28.86
+      },
+      "posicao": 21
+    }
+  ]
+}
